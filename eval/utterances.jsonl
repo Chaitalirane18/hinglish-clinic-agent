@@ -1,0 +1,100 @@
+{"id": 1, "text": "kal shaam 5 baje Dr Sharma se appointment book karni hai", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-19", "time": "17:00"}}
+{"id": 2, "text": "mujhe parso subah 10 baje skin doctor ko dikhana hai", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-20", "time": "10:00"}}
+{"id": 3, "text": "agle somvar Dr Mehta ke saath appointment chahiye", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-21"}}
+{"id": 4, "text": "aaj dopahar 2 baje ka slot milega kya Dr Sharma ka", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-18", "time": "14:00"}}
+{"id": 5, "text": "I want to book an appointment with Dr Sharma next friday at 11 am", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-25", "time": "11:00"}}
+{"id": 6, "text": "tomorrow morning 10 baje general physician ke paas appointment", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-19", "time": "10:00"}}
+{"id": 7, "text": "Dr Mehta ke liye 25 tareekh ko shaam 4 baje book kar do", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-25", "time": "16:00"}}
+{"id": 8, "text": "bhaiya kal subah 11 baje ka time de do Sharma sir ka", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-19", "time": "11:00"}}
+{"id": 9, "text": "mera naam Rahul Verma hai, kal 3 baje Dr Sharma se milna hai", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-19", "time": "15:00", "patient_name": "Rahul Verma"}}
+{"id": 10, "text": "appointment lena hai skin ke liye, budhvar ko shaam 5 baje", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-23", "time": "17:00"}}
+{"id": 11, "text": "Priya Singh bol rahi hoon, kal dopahar 12 baje ka slot chahiye Dr Mehta", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-19", "time": "12:00", "patient_name": "Priya Singh"}}
+{"id": 12, "text": "doctor sharma available hain kya shukravar ko 10 baje", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-25", "time": "10:00"}}
+{"id": 13, "text": "can I get an appointment tomorrow at 5 pm with the dermatologist", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-19", "time": "17:00"}}
+{"id": 14, "text": "agle hafte mangalvar subah 10 baje Dr Sharma", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-22", "time": "10:00"}}
+{"id": 15, "text": "mujhe Dr Mehta se milna hai 3 din baad shaam ko 4 baje", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-21", "time": "16:00"}}
+{"id": 16, "text": "book karo na Dr Sharma ke saath kal sham 4 bje", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-19", "time": "16:00"}}
+{"id": 17, "text": "hello, appointment chahiye tha, Dr Sharma, shanivar subah 11 baje", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-19", "time": "11:00"}}
+{"id": 18, "text": "next monday 3 pm Dr Mehta please", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-21", "time": "15:00"}}
+{"id": 19, "text": "kal ka koi slot khali hai Dr Sharma ke paas", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-19"}}
+{"id": 20, "text": "mujhe doctor ko dikhana hai kal subah", "today_iso": "2026-12-18", "intent": "book", "slots": {"date": "2026-12-19"}}
+{"id": 21, "text": "ek appointment chahiye aaj shaam 5 baje general physician", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-18", "time": "17:00"}}
+{"id": 22, "text": "Imran Khan naam hai, 9012345678 number hai, kal 10 baje Dr Mehta", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-19", "time": "10:00", "patient_name": "Imran Khan", "phone": "9012345678"}}
+{"id": 23, "text": "Amit Patel here, number 9988776655, book Dr Sharma tomorrow 4:30 pm", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-19", "time": "16:30", "patient_name": "Amit Patel", "phone": "9988776655"}}
+{"id": 24, "text": "kal hi dikhana hai, subah 10 baje Dr Sharma ko", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-19", "time": "10:00"}}
+{"id": 25, "text": "Sneha Kulkarni, phone 9876501234, appointment 28 tareekh ko dopahar 3 baje", "today_iso": "2026-12-18", "intent": "book", "slots": {"date": "2026-12-28", "time": "15:00", "patient_name": "Sneha Kulkarni", "phone": "9876501234"}}
+{"id": 26, "text": "can you book me with Dr Sharma on 22 December at 10:30", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-22", "time": "10:30"}}
+{"id": 27, "text": "saadhe 4 baje kal ka appointment Dr Mehta", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-19", "time": "16:30"}}
+{"id": 28, "text": "Dr Sharma ke liye dedh baje ka slot aaj", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-18", "time": "13:30"}}
+{"id": 29, "text": "mujhe check up karwana hai Dr Sharma se, guruvar subah 10 baje", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-24", "time": "10:00"}}
+{"id": 30, "text": "skin ki problem hai, doctor se milna hai, agle shukravar shaam 5 baje", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-25", "time": "17:00"}}
+{"id": 31, "text": "tomorrow 11:30 am Dr Sharma", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-19", "time": "11:30"}}
+{"id": 32, "text": "kal dopahar 2 baje Dr Mehta se appointment", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-19", "time": "14:00"}}
+{"id": 33, "text": "Rahul Verma, 9876543210, Dr Sharma, somvar subah 10 baje", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-21", "time": "10:00", "patient_name": "Rahul Verma", "phone": "9876543210"}}
+{"id": 34, "text": "ek slot dikhao Dr Mehta ke liye agle hafte", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-25"}}
+{"id": 35, "text": "appointment book kijiye dr sharma ke saath 24 tareekh subah 11 baje", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-24", "time": "11:00"}}
+{"id": 36, "text": "Dr Sharma se kal sham ko paanch baje milna hai", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-19", "time": "17:00"}}
+{"id": 37, "text": "mujhe kal subah das baje ka appointment chahiye", "today_iso": "2026-12-18", "intent": "book", "slots": {"date": "2026-12-19", "time": "10:00"}}
+{"id": 38, "text": "book an appointment 3 din baad, 11 baje, Dr Mehta", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-21", "time": "11:00"}}
+{"id": 39, "text": "arre bhai kal ka appointment lagana hai, Mehta sahab, shaam 5.30 baje", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "mehta", "date": "2026-12-19", "time": "17:30"}}
+{"id": 40, "text": "Dr Sharma tuesday 4 pm", "today_iso": "2026-12-18", "intent": "book", "slots": {"doctor": "sharma", "date": "2026-12-22", "time": "16:00"}}
+{"id": 41, "text": "mujhe apna appointment agle somvar ko shift karna hai", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"date": "2026-12-21"}}
+{"id": 42, "text": "can I reschedule my appointment to next friday 11 am", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"date": "2026-12-25", "time": "11:00"}}
+{"id": 43, "text": "appointment ka time change kar do, shaam 5 baje karna hai", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"time": "17:00"}}
+{"id": 44, "text": "mera number 9876543210 hai, appointment 25 tareekh ko dopahar 2 baje reschedule kar do", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"phone": "9876543210", "date": "2026-12-25", "time": "14:00"}}
+{"id": 45, "text": "reschedule my appointment to tomorrow 4 pm", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"date": "2026-12-19", "time": "16:00"}}
+{"id": 46, "text": "appointment aage badhana hai, budhvar subah 10 baje", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"date": "2026-12-23", "time": "10:00"}}
+{"id": 47, "text": "meri appointment kisi aur din rakh sakte hain?", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {}}
+{"id": 48, "text": "mujhe apni appointment ki date badalni hai", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {}}
+{"id": 49, "text": "Rahul Verma ka appointment guruvar ko shift kar dijiye shaam 4 baje", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"patient_name": "Rahul Verma", "date": "2026-12-24", "time": "16:00"}}
+{"id": 50, "text": "reschedule appointment please, 28 december 10:30 am", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"date": "2026-12-28", "time": "10:30"}}
+{"id": 51, "text": "appointment postpone karna hai agle hafte", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"date": "2026-12-25"}}
+{"id": 52, "text": "meri appointment ko shanivar subah 11 baje kar do", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"date": "2026-12-19", "time": "11:00"}}
+{"id": 53, "text": "can we move it to monday morning 10", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"date": "2026-12-21", "time": "10:00"}}
+{"id": 54, "text": "doctor sharma wali appointment ka time badal do, 3 baje kar do", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"doctor": "sharma", "time": "15:00"}}
+{"id": 55, "text": "appointment ko 3 din baad rakh do", "today_iso": "2026-12-18", "intent": "reschedule", "slots": {"date": "2026-12-21"}}
+{"id": 56, "text": "mujhe apna appointment cancel karna hai", "today_iso": "2026-12-18", "intent": "cancel", "slots": {}}
+{"id": 57, "text": "cancel my appointment please", "today_iso": "2026-12-18", "intent": "cancel", "slots": {}}
+{"id": 58, "text": "mera number 9876543210 hai, appointment cancel kar do", "today_iso": "2026-12-18", "intent": "cancel", "slots": {"phone": "9876543210"}}
+{"id": 59, "text": "kal wala appointment nahi aa paunga, cancel kar dijiye", "today_iso": "2026-12-18", "intent": "cancel", "slots": {"date": "2026-12-19"}}
+{"id": 60, "text": "Priya Singh ka appointment radd kar do", "today_iso": "2026-12-18", "intent": "cancel", "slots": {"patient_name": "Priya Singh"}}
+{"id": 61, "text": "appointment hata do mera, Dr Mehta wala", "today_iso": "2026-12-18", "intent": "cancel", "slots": {"doctor": "mehta"}}
+{"id": 62, "text": "i need to cancel tomorrow's appointment", "today_iso": "2026-12-18", "intent": "cancel", "slots": {"date": "2026-12-19"}}
+{"id": 63, "text": "main nahi aa sakta, appointment cancel karo", "today_iso": "2026-12-18", "intent": "cancel", "slots": {}}
+{"id": 64, "text": "9123456780 se booked appointment cancel karna hai", "today_iso": "2026-12-18", "intent": "cancel", "slots": {"phone": "9123456780"}}
+{"id": 65, "text": "shukravar ka appointment cancel kar dena", "today_iso": "2026-12-18", "intent": "cancel", "slots": {"date": "2026-12-25"}}
+{"id": 66, "text": "cancel kar do bhai", "today_iso": "2026-12-18", "intent": "cancel", "slots": {}}
+{"id": 67, "text": "appointment ko cancel karna hai, Dr Sharma ke saath tha", "today_iso": "2026-12-18", "intent": "cancel", "slots": {"doctor": "sharma"}}
+{"id": 68, "text": "clinic kitne baje khulta hai", "today_iso": "2026-12-18", "intent": "ask_timings", "slots": {"topic": "timings"}}
+{"id": 69, "text": "what are your clinic timings", "today_iso": "2026-12-18", "intent": "ask_timings", "slots": {"topic": "timings"}}
+{"id": 70, "text": "aap log kab tak khule rehte ho", "today_iso": "2026-12-18", "intent": "ask_timings", "slots": {"topic": "timings"}}
+{"id": 71, "text": "sunday ko clinic khula hai kya", "today_iso": "2026-12-18", "intent": "ask_timings", "slots": {"topic": "timings"}}
+{"id": 72, "text": "shaam ko kitne baje tak doctor milte hain", "today_iso": "2026-12-18", "intent": "ask_timings", "slots": {"topic": "timings"}}
+{"id": 73, "text": "opening hours kya hain", "today_iso": "2026-12-18", "intent": "ask_timings", "slots": {"topic": "timings"}}
+{"id": 74, "text": "lunch break kab hota hai", "today_iso": "2026-12-18", "intent": "ask_timings", "slots": {"topic": "timings"}}
+{"id": 75, "text": "kya clinic aaj khula hai", "today_iso": "2026-12-18", "intent": "ask_timings", "slots": {"topic": "timings"}}
+{"id": 76, "text": "Dr Sharma ki fees kitni hai", "today_iso": "2026-12-18", "intent": "ask_fees", "slots": {"topic": "fees"}}
+{"id": 77, "text": "consultation charge kya hai", "today_iso": "2026-12-18", "intent": "ask_fees", "slots": {"topic": "fees"}}
+{"id": 78, "text": "how much is the consultation fee", "today_iso": "2026-12-18", "intent": "ask_fees", "slots": {"topic": "fees"}}
+{"id": 79, "text": "skin doctor ki fees batao", "today_iso": "2026-12-18", "intent": "ask_fees", "slots": {"topic": "fees"}}
+{"id": 80, "text": "check up ke kitne paise lagenge", "today_iso": "2026-12-18", "intent": "ask_fees", "slots": {"topic": "fees"}}
+{"id": 81, "text": "fees kitni hai", "today_iso": "2026-12-18", "intent": "ask_fees", "slots": {"topic": "fees"}}
+{"id": 82, "text": "what do you charge for a visit", "today_iso": "2026-12-18", "intent": "ask_fees", "slots": {"topic": "fees"}}
+{"id": 83, "text": "Dr Mehta ka charge kitna hai", "today_iso": "2026-12-18", "intent": "ask_fees", "slots": {"topic": "fees"}}
+{"id": 84, "text": "clinic ka address kya hai", "today_iso": "2026-12-18", "intent": "ask_location", "slots": {"topic": "location"}}
+{"id": 85, "text": "where is the clinic located", "today_iso": "2026-12-18", "intent": "ask_location", "slots": {"topic": "location"}}
+{"id": 86, "text": "clinic kahan hai", "today_iso": "2026-12-18", "intent": "ask_location", "slots": {"topic": "location"}}
+{"id": 87, "text": "location bhej do", "today_iso": "2026-12-18", "intent": "ask_location", "slots": {"topic": "location"}}
+{"id": 88, "text": "kaise pahunchu clinic tak", "today_iso": "2026-12-18", "intent": "ask_location", "slots": {"topic": "location"}}
+{"id": 89, "text": "aapka clinic kis area mein hai", "today_iso": "2026-12-18", "intent": "ask_location", "slots": {"topic": "location"}}
+{"id": 90, "text": "address batana zara", "today_iso": "2026-12-18", "intent": "ask_location", "slots": {"topic": "location"}}
+{"id": 91, "text": "hello", "today_iso": "2026-12-18", "intent": "unclear", "slots": {}}
+{"id": 92, "text": "haan", "today_iso": "2026-12-18", "intent": "unclear", "slots": {}}
+{"id": 93, "text": "kuch samajh nahi aaya", "today_iso": "2026-12-18", "intent": "unclear", "slots": {}}
+{"id": 94, "text": "mera sar dard kar raha hai kaun si dawai lun", "today_iso": "2026-12-18", "intent": "unclear", "slots": {}}
+{"id": 95, "text": "weather kaisa hai aaj", "today_iso": "2026-12-18", "intent": "unclear", "slots": {}}
+{"id": 96, "text": "ok theek hai", "today_iso": "2026-12-18", "intent": "unclear", "slots": {}}
+{"id": 97, "text": "hmm", "today_iso": "2026-12-18", "intent": "unclear", "slots": {}}
+{"id": 98, "text": "kya aap mujhe sun pa rahe ho", "today_iso": "2026-12-18", "intent": "unclear", "slots": {}}
+{"id": 99, "text": "mujhe bukhaar hai kya karun", "today_iso": "2026-12-18", "intent": "unclear", "slots": {}}
+{"id": 100, "text": "wrong number", "today_iso": "2026-12-18", "intent": "unclear", "slots": {}}

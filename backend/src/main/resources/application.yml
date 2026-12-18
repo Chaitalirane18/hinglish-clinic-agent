@@ -1,0 +1,63 @@
+spring:
+  application:
+    name: clinic-agent-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/clinic}
+    username: ${DB_USER:clinic}
+    password: ${DB_PASSWORD:clinic}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate.jdbc.time_zone: UTC
+  flyway:
+    enabled: true
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      repositories:
+        enabled: false
+      timeout: 500ms
+      connect-timeout: 500ms
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 12MB
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+  metrics:
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
+        voice.stage: true
+
+app:
+  timezone: Asia/Kolkata
+  jwt:
+    secret: ${JWT_SECRET:dev-only-secret-change-me-dev-only-secret-change-me}
+    expiry-minutes: 60
+  ai:
+    base-url: ${AI_SERVICE_URL:http://localhost:8000}
+    connect-timeout-ms: 2000
+    read-timeout-ms: ${AI_READ_TIMEOUT_MS:20000}
+  slot-hold-seconds: 120
+  cors-allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://localhost:3000}
+  clinic:
+    name: ${CLINIC_NAME:Sunrise Family Clinic}
+    address: ${CLINIC_ADDRESS:12 MG Road, Pune, Maharashtra}
